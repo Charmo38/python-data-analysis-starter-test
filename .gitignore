@@ -1,0 +1,22 @@
+.DS_Store
+git add .
+git commit -m "Initial Project Structure"
+git branch -M main
+git remote add origin git@github.com:Charmo38/python-data-analysis-starter-test.git
+git push -u origin main
+# macOS
+.DS_Store
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
